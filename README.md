@@ -33,6 +33,37 @@ TurfZone is a web-based turf booking platform designed to simplify the process o
 **Payment Integration**
 - Razorpay
 
+
+## Application Screenshots
+
+### Customer Interface
+
+**User Login**
+![User Login](docs/screenshots/01-user-login.png)
+
+**Homepage**
+![TurfZone Homepage](docs/screenshots/02-homepage.png)
+
+**Available Turfs**
+![Turf Listings](docs/screenshots/03-turf-listings.png)
+
+**Turf Booking**
+![Turf Booking](docs/screenshots/04-turf-booking.png)
+
+**Shopping Cart**
+![Shopping Cart](docs/screenshots/05-cart.png)
+
+### Admin Interface
+
+**Admin Login**
+![Admin Login](docs/screenshots/06-admin-login.png)
+
+**Admin Dashboard**
+![Admin Dashboard](docs/screenshots/07-admin-dashboard.png)
+
+**Add New Turf**
+![Add Turf](docs/screenshots/08-add-turf.png)
+
 ## Project Structure
 
 ```text
