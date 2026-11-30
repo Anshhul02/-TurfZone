@@ -89,7 +89,7 @@ Turf_zone/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Anshhul02/-TurfZone.git 
 cd Turf_zone
 ```
 
