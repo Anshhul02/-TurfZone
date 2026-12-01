@@ -113,7 +113,6 @@ Create a `.env` file inside the `server` directory using `server/.env.example` a
 
 Add your own MongoDB connection string, application secret, Razorpay credentials, and port configuration.
 
-Never commit actual environment credentials.
 
 ### 5. Start the backend
 
